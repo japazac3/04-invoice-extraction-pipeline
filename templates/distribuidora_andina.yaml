@@ -1,0 +1,16 @@
+# Vendor B: different labels, date format and column order
+vendor: Distribuidora Andina EIRL
+match: 'DISTRIBUIDORA ANDINA'
+tax_rate: 0.18
+fields:
+  invoice_no: 'Factura\s*N[°º]\s*(\S+)'
+  date: 'Emisi[oó]n:\s*(\d{2}/\d{2}/\d{4})'
+  date_format: '%d/%m/%Y'
+  client: 'Se[ñn]or(?:es)?:\s*(.+)'
+  ruc: 'RUC cliente:\s*(\d{11})'
+totals:
+  subtotal: 'Op\. gravada\s*S/\s*([\d,]+\.\d{2})'
+  tax: 'IGV\s*S/\s*([\d,]+\.\d{2})'
+  total: 'Importe total\s*S/\s*([\d,]+\.\d{2})'
+# Columns: qty | code | description | unit price | amount
+line_regex: '^(?P<qty>\d+)\s+(?P<code>[A-Z]{2}-\d{3})\s+(?P<description>.+?)\s+(?P<unit_price>[\d,]+\.\d{2})\s+(?P<amount>[\d,]+\.\d{2})$'

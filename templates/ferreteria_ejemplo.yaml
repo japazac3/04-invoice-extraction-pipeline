@@ -1,0 +1,16 @@
+# Vendor A: table-based layout
+vendor: Ferreteria Ejemplo SAC
+match: 'FERRETERIA EJEMPLO'          # regex that identifies this vendor's invoices
+tax_rate: 0.18
+fields:
+  invoice_no: 'Invoice No:\s*(\S+)'
+  date: 'Date:\s*(\d{4}-\d{2}-\d{2})'
+  date_format: '%Y-%m-%d'
+  client: 'Client:\s*(.+)'
+  ruc: 'RUC:\s*(\d{11})'
+totals:
+  subtotal: 'Subtotal\s+([\d,]+\.\d{2})'
+  tax: 'IGV 18%\s+([\d,]+\.\d{2})'
+  total: '\bTOTAL\s+([\d,]+\.\d{2})'
+# One line item per text line: description, qty, unit price, amount
+line_regex: '^(?P<description>[A-Za-z].*?)\s+(?P<qty>\d+)\s+(?P<unit_price>[\d,]+\.\d{2})\s+(?P<amount>[\d,]+\.\d{2})$'

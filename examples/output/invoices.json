@@ -1,0 +1,565 @@
+[
+  {
+    "source_file": "A_F001-1001.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": false,
+    "invoice_no": "F001-1001",
+    "date": "2026-11-10",
+    "client": "Inversiones Titicaca EIRL",
+    "client_ruc": "20456789012",
+    "subtotal": 3589.35,
+    "tax": 646.08,
+    "total": 4235.43,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "PVC pipe 4in",
+        "code": null,
+        "qty": 47.0,
+        "unit_price": 9.75,
+        "amount": 458.25
+      },
+      {
+        "description": "Cement bag 42.5kg",
+        "code": null,
+        "qty": 75.0,
+        "unit_price": 8.9,
+        "amount": 667.5
+      },
+      {
+        "description": "Paint 4L",
+        "code": null,
+        "qty": 8.0,
+        "unit_price": 22.0,
+        "amount": 176.0
+      },
+      {
+        "description": "Sand m3",
+        "code": null,
+        "qty": 65.0,
+        "unit_price": 35.0,
+        "amount": 2275.0
+      },
+      {
+        "description": "Brick unit",
+        "code": null,
+        "qty": 28.0,
+        "unit_price": 0.45,
+        "amount": 12.6
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "A_F001-1002.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": false,
+    "invoice_no": "F001-1002",
+    "date": "2026-11-06",
+    "client": "Constructora Altiplano SAC",
+    "client_ruc": "20601234567",
+    "subtotal": 2220.95,
+    "tax": 399.77,
+    "total": 2620.72,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Brick unit",
+        "code": null,
+        "qty": 8.0,
+        "unit_price": 0.45,
+        "amount": 3.6
+      },
+      {
+        "description": "Cement bag 42.5kg",
+        "code": null,
+        "qty": 73.0,
+        "unit_price": 8.9,
+        "amount": 649.7
+      },
+      {
+        "description": "Steel rebar 1/2in",
+        "code": null,
+        "qty": 16.0,
+        "unit_price": 12.4,
+        "amount": 198.4
+      },
+      {
+        "description": "Paint 4L",
+        "code": null,
+        "qty": 29.0,
+        "unit_price": 22.0,
+        "amount": 638.0
+      },
+      {
+        "description": "PVC pipe 4in",
+        "code": null,
+        "qty": 75.0,
+        "unit_price": 9.75,
+        "amount": 731.25
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "A_F001-1003.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": false,
+    "invoice_no": "F001-1003",
+    "date": "2026-12-07",
+    "client": "Constructora Altiplano SAC",
+    "client_ruc": "20601234567",
+    "subtotal": 3650.25,
+    "tax": 657.04,
+    "total": 4307.29,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Cement bag 42.5kg",
+        "code": null,
+        "qty": 38.0,
+        "unit_price": 8.9,
+        "amount": 338.2
+      },
+      {
+        "description": "Steel rebar 1/2in",
+        "code": null,
+        "qty": 54.0,
+        "unit_price": 12.4,
+        "amount": 669.6
+      },
+      {
+        "description": "PVC pipe 4in",
+        "code": null,
+        "qty": 19.0,
+        "unit_price": 9.75,
+        "amount": 185.25
+      },
+      {
+        "description": "Sand m3",
+        "code": null,
+        "qty": 70.0,
+        "unit_price": 35.0,
+        "amount": 2450.0
+      },
+      {
+        "description": "Brick unit",
+        "code": null,
+        "qty": 16.0,
+        "unit_price": 0.45,
+        "amount": 7.2
+      }
+    ],
+    "errors": [],
+    "warnings": [
+      "Duplicate invoice number in batch"
+    ],
+    "status": "REVIEW"
+  },
+  {
+    "source_file": "A_F001-1003_copy.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": false,
+    "invoice_no": "F001-1003",
+    "date": "2026-12-07",
+    "client": "Constructora Altiplano SAC",
+    "client_ruc": "20601234567",
+    "subtotal": 3650.25,
+    "tax": 657.04,
+    "total": 4307.29,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Cement bag 42.5kg",
+        "code": null,
+        "qty": 38.0,
+        "unit_price": 8.9,
+        "amount": 338.2
+      },
+      {
+        "description": "Steel rebar 1/2in",
+        "code": null,
+        "qty": 54.0,
+        "unit_price": 12.4,
+        "amount": 669.6
+      },
+      {
+        "description": "PVC pipe 4in",
+        "code": null,
+        "qty": 19.0,
+        "unit_price": 9.75,
+        "amount": 185.25
+      },
+      {
+        "description": "Sand m3",
+        "code": null,
+        "qty": 70.0,
+        "unit_price": 35.0,
+        "amount": 2450.0
+      },
+      {
+        "description": "Brick unit",
+        "code": null,
+        "qty": 16.0,
+        "unit_price": 0.45,
+        "amount": 7.2
+      }
+    ],
+    "errors": [],
+    "warnings": [
+      "Duplicate invoice number in batch"
+    ],
+    "status": "REVIEW"
+  },
+  {
+    "source_file": "A_F001-1004.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": false,
+    "invoice_no": "F001-1004",
+    "date": "2026-11-20",
+    "client": "Obras del Sur SRL",
+    "client_ruc": "20123456789",
+    "subtotal": 1593.6,
+    "tax": 286.85,
+    "total": 1880.45,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Cement bag 42.5kg",
+        "code": null,
+        "qty": 48.0,
+        "unit_price": 8.9,
+        "amount": 427.2
+      },
+      {
+        "description": "Paint 4L",
+        "code": null,
+        "qty": 13.0,
+        "unit_price": 22.0,
+        "amount": 286.0
+      },
+      {
+        "description": "Steel rebar 1/2in",
+        "code": null,
+        "qty": 71.0,
+        "unit_price": 12.4,
+        "amount": 880.4
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "A_F001-1005.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": false,
+    "invoice_no": "F001-1005",
+    "date": "2026-11-05",
+    "client": "Obras del Sur SRL",
+    "client_ruc": "20123456789",
+    "subtotal": 2263.6,
+    "tax": 407.45,
+    "total": 2671.05,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Paint 4L",
+        "code": null,
+        "qty": 64.0,
+        "unit_price": 22.0,
+        "amount": 1408.0
+      },
+      {
+        "description": "Steel rebar 1/2in",
+        "code": null,
+        "qty": 69.0,
+        "unit_price": 12.4,
+        "amount": 855.6
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "A_F001-1006.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": false,
+    "invoice_no": "F001-1006",
+    "date": "2026-12-01",
+    "client": "Inversiones Titicaca EIRL",
+    "client_ruc": "20456789012",
+    "subtotal": 2688.6,
+    "tax": 483.95,
+    "total": 999.99,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Cement bag 42.5kg",
+        "code": null,
+        "qty": 74.0,
+        "unit_price": 8.9,
+        "amount": 658.6
+      },
+      {
+        "description": "Sand m3",
+        "code": null,
+        "qty": 58.0,
+        "unit_price": 35.0,
+        "amount": 2030.0
+      }
+    ],
+    "errors": [],
+    "warnings": [
+      "Subtotal + tax ≠ total 999.99"
+    ],
+    "status": "REVIEW"
+  },
+  {
+    "source_file": "A_F001-1007_scanned.pdf",
+    "vendor": "Ferreteria Ejemplo SAC",
+    "ocr": true,
+    "invoice_no": "F001-1007",
+    "date": "2026-11-25",
+    "client": "Inversiones Titicaca EIRL",
+    "client_ruc": "20456789012",
+    "subtotal": 3027.85,
+    "tax": 545.01,
+    "total": 3572.86,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Cement bag 42.5kg",
+        "code": null,
+        "qty": 79.0,
+        "unit_price": 8.9,
+        "amount": 703.1
+      },
+      {
+        "description": "Brick unit",
+        "code": null,
+        "qty": 15.0,
+        "unit_price": 0.45,
+        "amount": 6.75
+      },
+      {
+        "description": "Sand m3",
+        "code": null,
+        "qty": 64.0,
+        "unit_price": 35.0,
+        "amount": 2240.0
+      },
+      {
+        "description": "PVC pipe 4in",
+        "code": null,
+        "qty": 8.0,
+        "unit_price": 9.75,
+        "amount": 78.0
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "B_E001-311.pdf",
+    "vendor": "Distribuidora Andina EIRL",
+    "ocr": false,
+    "invoice_no": "E001-311",
+    "date": "2026-11-21",
+    "client": "Inversiones Titicaca EIRL",
+    "client_ruc": "20456789012",
+    "subtotal": 642.7,
+    "tax": 115.69,
+    "total": 758.39,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Tubo PVC desague 4",
+        "code": "TU-104",
+        "qty": 16.0,
+        "unit_price": 18.7,
+        "amount": 299.2
+      },
+      {
+        "description": "Fierro corrugado 3/8",
+        "code": "FI-210",
+        "qty": 12.0,
+        "unit_price": 24.5,
+        "amount": 294.0
+      },
+      {
+        "description": "Ladrillo King Kong",
+        "code": "LA-015",
+        "qty": 45.0,
+        "unit_price": 1.1,
+        "amount": 49.5
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "B_E001-312.pdf",
+    "vendor": "Distribuidora Andina EIRL",
+    "ocr": false,
+    "invoice_no": "E001-312",
+    "date": "2026-11-06",
+    "client": "Constructora Altiplano SAC",
+    "client_ruc": "20601234567",
+    "subtotal": 2225.6,
+    "tax": 400.61,
+    "total": 2626.21,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Ladrillo King Kong",
+        "code": "LA-015",
+        "qty": 47.0,
+        "unit_price": 1.1,
+        "amount": 51.7
+      },
+      {
+        "description": "Tubo PVC desague 4",
+        "code": "TU-104",
+        "qty": 29.0,
+        "unit_price": 18.7,
+        "amount": 542.3
+      },
+      {
+        "description": "Fierro corrugado 3/8",
+        "code": "FI-210",
+        "qty": 19.0,
+        "unit_price": 24.5,
+        "amount": 465.5
+      },
+      {
+        "description": "Cemento Sol 42.5kg",
+        "code": "CE-001",
+        "qty": 39.0,
+        "unit_price": 29.9,
+        "amount": 1166.1
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "B_E001-313.pdf",
+    "vendor": "Distribuidora Andina EIRL",
+    "ocr": false,
+    "invoice_no": "E001-313",
+    "date": "2026-11-08",
+    "client": "Constructora Altiplano SAC",
+    "client_ruc": "20601234567",
+    "subtotal": 1526.5,
+    "tax": 274.77,
+    "total": 1801.27,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Tubo PVC desague 4",
+        "code": "TU-104",
+        "qty": 32.0,
+        "unit_price": 18.7,
+        "amount": 598.4
+      },
+      {
+        "description": "Cemento Sol 42.5kg",
+        "code": "CE-001",
+        "qty": 27.0,
+        "unit_price": 29.9,
+        "amount": 807.3
+      },
+      {
+        "description": "Fierro corrugado 3/8",
+        "code": "FI-210",
+        "qty": 3.0,
+        "unit_price": 24.5,
+        "amount": 73.5
+      },
+      {
+        "description": "Ladrillo King Kong",
+        "code": "LA-015",
+        "qty": 43.0,
+        "unit_price": 1.1,
+        "amount": 47.3
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "B_E001-314.pdf",
+    "vendor": "Distribuidora Andina EIRL",
+    "ocr": false,
+    "invoice_no": "E001-314",
+    "date": "2026-12-06",
+    "client": "Constructora Altiplano SAC",
+    "client_ruc": "20601234567",
+    "subtotal": 1049.7,
+    "tax": 188.95,
+    "total": 1238.65,
+    "tax_rate": 0.18,
+    "items": [
+      {
+        "description": "Ladrillo King Kong",
+        "code": "LA-015",
+        "qty": 38.0,
+        "unit_price": 1.1,
+        "amount": 41.8
+      },
+      {
+        "description": "Fierro corrugado 3/8",
+        "code": "FI-210",
+        "qty": 30.0,
+        "unit_price": 24.5,
+        "amount": 735.0
+      },
+      {
+        "description": "Tubo PVC desague 4",
+        "code": "TU-104",
+        "qty": 5.0,
+        "unit_price": 18.7,
+        "amount": 93.5
+      },
+      {
+        "description": "Cemento Sol 42.5kg",
+        "code": "CE-001",
+        "qty": 6.0,
+        "unit_price": 29.9,
+        "amount": 179.4
+      }
+    ],
+    "errors": [],
+    "warnings": [],
+    "status": "OK"
+  },
+  {
+    "source_file": "X_unknown_vendor.pdf",
+    "vendor": null,
+    "ocr": false,
+    "invoice_no": null,
+    "date": null,
+    "client": null,
+    "client_ruc": null,
+    "subtotal": null,
+    "tax": null,
+    "total": null,
+    "tax_rate": 0.18,
+    "items": [],
+    "errors": [
+      "No template matches this document (unknown vendor/layout)"
+    ],
+    "warnings": [],
+    "status": "ERROR"
+  }
+]
